@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "pgarciapg-plugins",
-  "description": "Claude Code plugins by Pablo Garcia Pizano: multi-agent hackathons and a checker for single-file HTML pages",
+  "description": "Claude Code plugins by Pablo Garcia Pizano: multi-agent hackathons, a checker for single-file HTML pages, and a two-model check of finished work",
   "owner": {
     "name": "Pablo Garcia Pizano",
     "email": "pgarciapg@users.noreply.github.com"
@@ -26,6 +26,16 @@
       },
       "source": "./plugins/page-checker",
       "category": "development"
+    },
+    {
+      "name": "second-opinion",
+      "description": "Before you act on Claude's work, have two other models try to prove it wrong: a fresh Claude reviewer checks live sources, and OpenAI Codex reviews a redacted evidence pack.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pablo Garcia Pizano"
+      },
+      "source": "./plugins/second-opinion",
+      "category": "productivity"
     }
   ],
   "renames": {
