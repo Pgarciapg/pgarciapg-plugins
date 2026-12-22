@@ -1,0 +1,9 @@
+{
+  "name": "second-opinion",
+  "description": "Before you act on Claude's work, have two other models try to prove it wrong: a fresh Claude reviewer checks live sources, and OpenAI Codex reviews a redacted evidence pack.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Pablo Garcia Pizano"
+  },
+  "license": "MIT"
+}
