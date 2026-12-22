@@ -1,42 +1,12 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "pgarciapg-plugins",
-  "description": "Pablo's collection of Claude Code plugins including design tools and notifications",
+  "description": "Claude Code plugins by Pablo Garcia Pizano: multi-agent hackathons and a checker for single-file HTML pages",
   "owner": {
     "name": "Pablo Garcia Pizano",
     "email": "pgarciapg@users.noreply.github.com"
   },
   "plugins": [
-    {
-      "name": "design-team",
-      "description": "A multi-agent design department for Claude Code: UX, visual, copy, accessibility, tokens, and implementation",
-      "version": "1.0.0",
-      "author": {
-        "name": "Pablo Garcia Pizano"
-      },
-      "source": "./plugins/design-team",
-      "category": "development"
-    },
-    {
-      "name": "domain-scout",
-      "description": "AI-powered domain name finder that analyzes your codebase, generates creative name suggestions, and searches registrars for availability and pricing",
-      "version": "1.0.0",
-      "author": {
-        "name": "Pablo Garcia Pizano"
-      },
-      "source": "./plugins/domain-scout",
-      "category": "development"
-    },
-    {
-      "name": "mvp-builder",
-      "description": "End-to-end MVP builder for client projects using Next.js 16, Supabase, Tailwind v4, and Vercel. Includes kickoff, scaffolding, database management, deployment workflows, AI integration, and design-first prototyping.",
-      "version": "2.0.1",
-      "author": {
-        "name": "Pablo Garcia Pizano"
-      },
-      "source": "./plugins/mvp-builder",
-      "category": "development"
-    },
     {
       "name": "hackathon",
       "description": "Run competitive multi-team hackathons as dynamic workflows. Teams pitch with HTML mockups, judges check feasibility and value, and you pick from a gallery before anything gets built.",
@@ -48,34 +18,22 @@
       "category": "development"
     },
     {
-      "name": "codex-tools",
-      "description": "OpenAI Codex integration for PR review and implementation plan review from within Claude Code",
+      "name": "page-checker",
+      "description": "Check a single, self-contained HTML file for unreadable text, missing labels, unsafe motion, phone layout problems, leftover placeholders and more. Not for React or Tailwind projects.",
       "version": "1.0.0",
       "author": {
         "name": "Pablo Garcia Pizano"
       },
-      "source": "./plugins/codex-tools",
+      "source": "./plugins/page-checker",
       "category": "development"
-    },
-    {
-      "name": "whiteboard",
-      "description": "Generate a single self-contained HTML whiteboard that visually recaps the current work — Mermaid diagrams + tables + a where-we-are header — and opens it in the browser.",
-      "version": "1.0.0",
-      "author": {
-        "name": "Pablo Garcia Pizano"
-      },
-      "source": "./plugins/whiteboard",
-      "category": "productivity"
-    },
-    {
-      "name": "teach-session",
-      "description": "A rigorous tutor skill that verifies you deeply understand a coding session, PR, or concept — restate-first, drill-the-why, quiz with AskUserQuestion, and a color-coded HTML mastery checklist. Great for onboarding and for understanding agent-written code before you ship it.",
-      "version": "1.0.0",
-      "author": {
-        "name": "Pablo Garcia Pizano"
-      },
-      "source": "./plugins/teach-session",
-      "category": "productivity"
     }
-  ]
+  ],
+  "renames": {
+    "codex-tools": null,
+    "design-team": null,
+    "domain-scout": null,
+    "mvp-builder": null,
+    "whiteboard": null,
+    "teach-session": null
+  }
 }

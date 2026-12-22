@@ -1,8 +1,0 @@
-{
-  "name": "whiteboard",
-  "description": "Generate a single self-contained HTML whiteboard that visually recaps the current work — Mermaid diagrams + tables + a where-we-are header — and opens it in the browser.",
-  "version": "1.0.0",
-  "author": {
-    "name": "Pablo Garcia Pizano"
-  }
-}
