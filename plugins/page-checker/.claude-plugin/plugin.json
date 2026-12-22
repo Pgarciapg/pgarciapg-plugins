@@ -1,0 +1,9 @@
+{
+  "name": "page-checker",
+  "description": "Check a single, self-contained HTML file for unreadable text, missing labels, unsafe motion, phone layout problems, leftover placeholders and more. Not for React or Tailwind projects.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Pablo Garcia Pizano"
+  },
+  "license": "MIT"
+}
